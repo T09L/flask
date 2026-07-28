@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+                 <form action="/add" method ="POST">
+                        <input type="text" name="words" placeholder="words" required>
+                        <input type="text" name="review" placeholder="review" required>
+                        <button type="submit">Enter</button>
+
+                 </form>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block body %}
+            {% if mistake %}
+                 <p class="mistake">{{mistake}}</p>
+             {% endif %}
+
+               <form action="/login" method="POST">
+                     <input type="text" name="name" placeholder="Name" required>
+                     <input type="password" name="password" placeholder="Password" required>
+                     <button type="submit">Enter</button>
+               </form>
+
+{% endblock %}

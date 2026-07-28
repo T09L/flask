@@ -1,0 +1,19 @@
+
+{% extends "layout.html" %}
+{% block body %}
+     <h1>{{ n['words'] }}</h1>
+      <p>{{ n['review'] }}</p>
+
+     {% if session.get("user_id") == n['user_id'] %}
+        <form action="/delete/{{ n['id'] }}" method="POST">
+            <button type="submit">delete</button>
+        </form>
+
+        <form atrion="/edit/{{ n['id'] }}" method="POST">
+            <button type="submit">Edit</button>
+
+        </form>
+       {%endif%}
+
+
+{% endblock %}

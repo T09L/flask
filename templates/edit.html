@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% block body %}
+
+<form action="/edit/{{ n['id'] }}" method="POST">
+    <input type="text" name="words" value="{{ n['words'] }}" required>
+    <input type="text" name="review" value="{{ n['review'] }}" required>
+    <button type="submit">Save</button>
+</form>
+
+{% endblock %}

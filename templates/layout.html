@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+      <head>
+        <title>Grow</title>
+        <link rel="stylesheet" href="/static/styles.css?utf=9">
+        <script src="/static/script.js" defer></script>
+      </head>
+    <body>
+      <nav class="navbar">
+         <div class="search">
+       <input type="text" id="field" placeholder="Search..." autocomplete="off">
+       <ul id="result" class="result"></ul>
+    </div>
+
+      <div class="right">
+        <a href="/add">add</a>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+     </div>
+      </nav>
+         <div>
+             {% block body %}
+             {% endblock %}
+           </div>
+      </body>
+</html>
