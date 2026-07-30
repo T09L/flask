@@ -32,7 +32,7 @@ def login_required(f):
     return decorated_function
 
 @app.route("/")
-def first():
+def home():
     db=get_db()
     s =db.execute("SELECT * FROM share").fetchone()
     return render_template("share.html",s=s)
